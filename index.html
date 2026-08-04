@@ -110,8 +110,8 @@
       }
       .lastResult,
       .lowOrHi {
-        background: #f8fafc;
-        color: #1f2937;
+        background: #111827;
+        color: #ffffff;
         border: 1px solid #e5e7eb;
       }
       .game-actions {
@@ -221,8 +221,8 @@
       lowOrHi.textContent = '';
       setGameOver();
     } else {
-      lastResult.style.backgroundColor = '#f8fafc';
-      lastResult.style.color = '#1f2937';
+      lastResult.style.backgroundColor = 'black';
+      lastResult.style.color = '#ffffff';
       if (userGuess > randomNumber) {
         lastResult.textContent = 'Incorrecto! El número es mayor!';
       } else if (userGuess < randomNumber) {
